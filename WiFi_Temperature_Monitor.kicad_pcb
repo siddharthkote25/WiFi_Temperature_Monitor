@@ -7,6 +7,14 @@
 		(legacy_teardrops no)
 	)
 	(paper "A4")
+	(title_block
+		(title "Wifi Temprature Monitor ")
+		(date "2026-12-28")
+		(company "Personal project ")
+		(comment 1 "Arduino Nano ESP32 based embedded monitoring system.")
+		(comment 2 "Wi-Fi connectivity with buzzer-based temperature alerts using FreeRTOS.")
+		(comment 3 "DHT22 sensor for real-time temperature and humidity measurement.")
+	)
 	(layers
 		(0 "F.Cu" signal)
 		(2 "B.Cu" signal)
@@ -2498,8 +2506,8 @@
 		)
 	)
 	(gr_rect
-		(start 132.5 52.5)
-		(end 176 107.5)
+		(start 131.5 52.5)
+		(end 176 108)
 		(stroke
 			(width 0.05)
 			(type default)
