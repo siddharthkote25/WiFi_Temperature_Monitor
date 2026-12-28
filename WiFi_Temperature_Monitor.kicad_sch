@@ -2774,7 +2774,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "MountingHole:MountingHole_2.7mm"
 			(at 133.579 139.8634 0)
 			(hide yes)
 			(show_name no)
@@ -2850,7 +2850,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "MountingHole:MountingHole_2.7mm"
 			(at 172.3727 139.7817 0)
 			(hide yes)
 			(show_name no)
@@ -3173,7 +3173,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "MountingHole:MountingHole_2.7mm"
 			(at 112.8549 139.9369 0)
 			(hide yes)
 			(show_name no)
@@ -3331,7 +3331,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "MountingHole:MountingHole_2.7mm"
 			(at 153.67 139.7 0)
 			(hide yes)
 			(show_name no)
